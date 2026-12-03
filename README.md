@@ -171,3 +171,6 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
   <a href="https://www.linkedin.com/in/claudio-tassis/">LinkedIn</a> ·
   <a href="mailto:claudiotassis@gmail.com">claudiotassis@gmail.com</a>
 </div>
+
+<!-- housekeeping: profile README touch 2026-12-03 -->
+
