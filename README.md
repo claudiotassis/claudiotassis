@@ -174,3 +174,5 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
 
 <!-- housekeeping: profile README touch 2026-12-03 -->
 
+
+<!-- pair: coauthored housekeeping 2026-12-04 -->
