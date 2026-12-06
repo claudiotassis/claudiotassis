@@ -176,3 +176,6 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
 
 
 <!-- pair: coauthored housekeeping 2026-12-04 -->
+
+<!-- collab note: paired with barcodelabs-dev on 2026-12-06 -->
+
