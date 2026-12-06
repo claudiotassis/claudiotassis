@@ -34,8 +34,8 @@ const claudio = {
   studio: "BarCode Labs",
   role: ["Founder", "Full Stack Engineer"],
   location: "Vitória · ES · Brazil",
-  shipping: ["Planeja.ai", "Tatame", "NutriBase", "TeachersHub", "Fisio360"],
-  stack: ["TypeScript", "React", "Next.js", "NestJS", "Flutter", "OpenAI"],
+  shipping: ["RM Connect", "Planeja.ai", "Tatame", "NutriBase", "TeachersHub", "Fisio360"],
+  stack: ["TypeScript", "React", "Next.js", "NestJS", "Python", "FastAPI", "Flutter", "OpenAI"],
   languages: ["pt-BR", "en"],
   ping: "claudiotassis@gmail.com",
 };
@@ -49,7 +49,17 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
 
 <table>
   <tr>
-    <td width="50%">
+    <td colspan="2" align="center">
+      <a href="https://rmconnect.pro/">
+        <img src="./portfolio/rmconnect.jpg" alt="RM Connect — Portais Educacionais Integrados ao TOTVS RM" width="100%" />
+      </a>
+      <h3><a href="https://rmconnect.pro/">RM Connect</a> · <a href="https://demo.rmconnect.pro/">Demo pública</a></h3>
+      <p>Portais educacionais integrados ao TOTVS RM · Portal do Professor (planejamento BNCC, chamada, avaliações, conselho e PEI), onboarding multi-unidades, propostas comerciais, RBAC e auditoria.<br/>
+      <code>Next.js · React · TypeScript · FastAPI · PostgreSQL · TOTVS RM</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://planeja.ai">
         <img src="./portfolio/planeja.jpg" alt="PLANEJA.AI" />
       </a>
@@ -57,7 +67,7 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
       <p>SaaS educacional · questões com IA, correção de redações, Pix / Mercado Pago.<br/>
       <code>React · Express · Python · MySQL · OpenAI</code></p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://www.tatame.website">
         <img src="./portfolio/tatame.jpg" alt="TATAME" />
       </a>
@@ -67,7 +77,7 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://www.nutribase.fit">
         <img src="./portfolio/nutribase.jpg" alt="NutriBase" />
       </a>
@@ -75,7 +85,7 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
       <p>SaaS para nutricionistas · agenda, prontuário, planos TACO + IA.<br/>
       <code>React · NestJS · Prisma · Tailwind · OpenAI</code></p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://www.teachershub.website">
         <img src="./portfolio/teachershub.jpg" alt="TeachersHub" />
       </a>
@@ -85,7 +95,7 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://www.fisio360.website">
         <img src="./portfolio/fisio360.jpg" alt="Fisio360" />
       </a>
@@ -93,11 +103,11 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
       <p>SaaS para clínicas de fisioterapia · agenda, mapa do corpo, financeiro.<br/>
       <code>React · NestJS · Prisma · Tailwind</code></p>
     </td>
-    <td width="50%">
-      <a href="https://barcodelabs.com.br/#portfolio">
+    <td width="50%" valign="top">
+      <a href="https://manutencaoma.com.br/">
         <img src="./portfolio/ma-manutencao.jpg" alt="M/A Manutenção & Metrologia" />
       </a>
-      <h3><a href="https://barcodelabs.com.br/#portfolio">M/A Manutenção &amp; Metrologia</a></h3>
+      <h3><a href="https://manutencaoma.com.br/">M/A Manutenção &amp; Metrologia</a></h3>
       <p>Site institucional B2B · landing de conversão e captação de orçamentos.<br/>
       <code>Next.js · TypeScript · Tailwind · Framer Motion</code></p>
     </td>
@@ -112,7 +122,7 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,postgres,mysql,prisma,flutter,git,docker" alt="Daily stack" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,figma,vite,tailwind,py,linux,aws,vercel,github" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,figma,vite,tailwind,py,fastapi,linux,aws,vercel,github" alt="Tools" />
 </p>
 
 <img src="./assets/scroll-hint.svg" alt="" width="100%" />
@@ -134,34 +144,19 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
 ## Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=claudiotassis&show_icons=true&theme=amber&hide_border=true&bg_color=0A0A0B&title_color=E8A83C&icon_color=E8A83C&text_color=F5F5F0&count_private=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-streak-stats.demolab.com/?user=claudiotassis&theme=dark&hide_border=true&background=0A0A0B&ring=E8A83C&fire=E8A83C&currStreakLabel=E8A83C" alt="GitHub streak" />
+  <img src="./profile-summary-card-output/slateorange/0-profile-details.svg" alt="GitHub profile details" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=claudiotassis&layout=compact&theme=amber&hide_border=true&bg_color=0A0A0B&title_color=E8A83C&text_color=F5F5F0" alt="Top languages" />
+  <img height="180" src="./profile-summary-card-output/slateorange/3-stats.svg" alt="GitHub stats" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=claudiotassis&theme=dark&hide_border=true&background=0A0A0B&ring=E8A83C&fire=E8A83C&currStreakLabel=E8A83C" alt="GitHub streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=claudiotassis&theme=github-compact&bg_color=0A0A0B&color=E8A83C&line=E8A83C&point=F0B84D&area=true&hide_border=true" alt="Contribution graph" />
+  <img height="170" src="./profile-summary-card-output/slateorange/1-repos-per-language.svg" alt="Repos per language" />
+  <img height="170" src="./profile-summary-card-output/slateorange/2-most-commit-language.svg" alt="Most commit language" />
+  <img height="170" src="./profile-summary-card-output/slateorange/4-productive-time.svg" alt="Productive time" />
 </div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=claudiotassis&theme=onedark&row=1&column=7&margin-w=8&no-bg=true" alt="Trophies" />
-</div>
-
-<details>
-<summary>Profile cards</summary>
-
-<br/>
-
-![details](./profile-summary-card-output/tokyonight/0-profile-details.svg)
-![langs](./profile-summary-card-output/tokyonight/1-repos-per-language.svg)
-![commits](./profile-summary-card-output/tokyonight/2-most-commit-language.svg)
-![stats](./profile-summary-card-output/tokyonight/3-stats.svg)
-![time](./profile-summary-card-output/tokyonight/4-productive-time.svg)
-
-</details>
 
 ---
 
@@ -171,11 +166,3 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
   <a href="https://www.linkedin.com/in/claudio-tassis/">LinkedIn</a> ·
   <a href="mailto:claudiotassis@gmail.com">claudiotassis@gmail.com</a>
 </div>
-
-<!-- housekeeping: profile README touch 2026-12-03 -->
-
-
-<!-- pair: coauthored housekeeping 2026-12-04 -->
-
-<!-- collab note: paired with barcodelabs-dev on 2026-12-06 -->
-
