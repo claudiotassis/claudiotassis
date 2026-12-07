@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <a href="https://claudiotassis.github.io">
     <img src="./assets/hero-3d.svg" alt="Claudio Tassis — BarCode Labs 3D world" width="100%" />
   </a>
@@ -149,7 +149,7 @@ Produtos construídos de ponta a ponta. Demo 3D: **[claudiotassis.github.io](htt
 
 <div align="center">
   <img height="180" src="./profile-summary-card-output/slateorange/3-stats.svg" alt="GitHub stats" />
-  <img height="180" src="https://streak-stats.demolab.com/?user=claudiotassis&theme=dark&hide_border=true&background=0A0A0B&ring=E8A83C&fire=E8A83C&currStreakLabel=E8A83C" alt="GitHub streak" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=claudiotassis&theme=dark&hide_border=true&background=0D1117&ring=E8A83C&fire=E8A83C&currStreakLabel=E8A83C" alt="GitHub streak" />
 </div>
 
 <div align="center">

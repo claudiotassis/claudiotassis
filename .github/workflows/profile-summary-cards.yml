@@ -1,4 +1,4 @@
-name: GitHub-Profile-Summary-Cards
+﻿name: GitHub-Profile-Summary-Cards
 
 on:
   schedule:
@@ -19,3 +19,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+      # Action already commits generated cards; pull and recolor to GitHub dark canvas
+      - name: Match GitHub dark background on slateorange cards
+        run: |
+          git pull --rebase origin main
+          find profile-summary-card-output/slateorange -name '*.svg' -print0 \
+            | xargs -0 sed -i 's/fill="#36393f"/fill="#0d1117"/g'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/slateorange
+          if ! git diff --cached --quiet; then
+            git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "style: match slateorange card bg to GitHub dark (#0d1117)"
+            git push
+          fi
